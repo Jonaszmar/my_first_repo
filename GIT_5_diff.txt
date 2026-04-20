@@ -1,0 +1,2 @@
+do już istniejącego pliku "nowy_plik.txt" dodano napis "hello world"
+utworzono nowy plik "drugi_plik.txt" i dodanego do niego napis.

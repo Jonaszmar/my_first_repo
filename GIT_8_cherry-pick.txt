@@ -1,0 +1,9 @@
+* 7caff3e Diff ostatnich commitów
+* 8872dd1 Log na gałęzi test
+* 719055e Zmiana README na test
+* 88b192f Pliki z wynikami na gałęzi test
+* 4d31626 Dodanie logów i szczegółów commita
+* 39079db dodano opis zmian z git diff
+* dac85b6 Aktualizacja statusów i przywrócenie pliku
+* b9aa5a9 Dodanie plików status
+* 9da60dd dodanie plików wersji git i pomysl

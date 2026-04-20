@@ -1,0 +1,12 @@
+*   5bc8b97 Merge branch 'test'
+|\  
+| * 719055e Zmiana README na test
+| * 88b192f Pliki z wynikami na gałęzi test
+* | 9f51e2c Zmiana README na main-poprawka
+* | 4c79189 Zmiana README na main
+|/  
+* 4d31626 Dodanie logów i szczegółów commita
+* 39079db dodano opis zmian z git diff
+* dac85b6 Aktualizacja statusów i przywrócenie pliku
+* b9aa5a9 Dodanie plików status
+* 9da60dd dodanie plików wersji git i pomysl

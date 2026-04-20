@@ -1,0 +1,22 @@
+* 61e0059 Log graficzny test
+* 9233dd0 Rebase zapis
+* 75a0b30 Stan repo
+* ebad8b1 Przywrócenie stash i zmiany
+*   defaccd Merge branch 'test'
+|\  
+| * 7caff3e Diff ostatnich commitów
+| * 8872dd1 Log na gałęzi test
+* | e5f1ca0 Zapis listy stash
+* | 40c6963 Dodanie historii gałęzi i konfliktu
+* | 5bc8b97 Merge branch 'test'
+|\| 
+| * 719055e Zmiana README na test
+| * 88b192f Pliki z wynikami na gałęzi test
+* | 9f51e2c Zmiana README na main-poprawka
+* | 4c79189 Zmiana README na main
+|/  
+* 4d31626 Dodanie logów i szczegółów commita
+* 39079db dodano opis zmian z git diff
+* dac85b6 Aktualizacja statusów i przywrócenie pliku
+* b9aa5a9 Dodanie plików status
+* 9da60dd dodanie plików wersji git i pomysl

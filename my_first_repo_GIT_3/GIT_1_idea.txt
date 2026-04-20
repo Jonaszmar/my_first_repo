@@ -1,0 +1,1 @@
+Nauczyciel tworzy test, zapisując kolejne poprawki w systemie kontroli wersji (np. Git). Może porównać wersje pytań, cofnąć błędne zmiany i zachować przejrzystą historię edycji.

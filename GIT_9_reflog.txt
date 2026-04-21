@@ -1,0 +1,39 @@
+9364359 HEAD@{0}: commit: Historia po reset
+8dd7aa0 HEAD@{1}: reset: moving to HEAD~1
+cf34134 HEAD@{2}: commit: Zapis historii przed reset
+8dd7aa0 HEAD@{3}: commit: Cherry-pick zapis
+61e0059 HEAD@{4}: cherry-pick: Log graficzny test
+9233dd0 HEAD@{5}: checkout: moving from test to master
+a530d80 HEAD@{6}: commit: Log graficzny test
+7caff3e HEAD@{7}: checkout: moving from master to test
+9233dd0 HEAD@{8}: commit: Rebase zapis
+75a0b30 HEAD@{9}: rebase (finish): returning to refs/heads/master
+75a0b30 HEAD@{10}: rebase (start): checkout HEAD~2
+75a0b30 HEAD@{11}: commit: Stan repo
+ebad8b1 HEAD@{12}: commit: Przywrócenie stash i zmiany
+defaccd HEAD@{13}: merge test: Merge made by the 'ort' strategy.
+e5f1ca0 HEAD@{14}: checkout: moving from test to master
+7caff3e HEAD@{15}: commit: Diff ostatnich commitów
+8872dd1 HEAD@{16}: commit: Log na gałęzi test
+719055e HEAD@{17}: checkout: moving from master to test
+e5f1ca0 HEAD@{18}: commit: Zapis listy stash
+40c6963 HEAD@{19}: reset: moving to HEAD
+40c6963 HEAD@{20}: commit: Dodanie historii gałęzi i konfliktu
+5bc8b97 HEAD@{21}: commit (merge): Merge branch 'test'
+9f51e2c HEAD@{22}: reset: moving to HEAD~1
+2d6ba7b HEAD@{23}: commit (merge): Merge branch 'test'
+9f51e2c HEAD@{24}: commit: Zmiana README na main-poprawka
+4c79189 HEAD@{25}: reset: moving to HEAD
+4c79189 HEAD@{26}: reset: moving to HEAD
+4c79189 HEAD@{27}: checkout: moving from test to master
+719055e HEAD@{28}: commit: Zmiana README na test
+88b192f HEAD@{29}: checkout: moving from master to test
+4c79189 HEAD@{30}: commit: Zmiana README na main
+4d31626 HEAD@{31}: checkout: moving from test to master
+88b192f HEAD@{32}: commit: Pliki z wynikami na gałęzi test
+4d31626 HEAD@{33}: checkout: moving from master to test
+4d31626 HEAD@{34}: commit: Dodanie logów i szczegółów commita
+39079db HEAD@{35}: commit: dodano opis zmian z git diff
+dac85b6 HEAD@{36}: commit: Aktualizacja statusów i przywrócenie pliku
+b9aa5a9 HEAD@{37}: commit: Dodanie plików status
+9da60dd HEAD@{38}: commit (initial): dodanie plików wersji git i pomysl

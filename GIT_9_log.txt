@@ -1,0 +1,121 @@
+commit 8dd7aa0e9b317dec5eb9bb51250e9748e9065ee6
+Author: Jonaszmar <jonasz@so.net.pl>
+Date:   Mon Apr 20 21:09:46 2026 +0200
+
+    Cherry-pick zapis
+
+commit 61e0059c5484913a4c397f0fa99844c0d3124868
+Author: Jonaszmar <jonasz@so.net.pl>
+Date:   Mon Apr 20 21:06:39 2026 +0200
+
+    Log graficzny test
+
+commit 9233dd0c697259281f14e95534ec52c1f0a3ec66
+Author: Jonaszmar <jonasz@so.net.pl>
+Date:   Mon Apr 20 21:06:02 2026 +0200
+
+    Rebase zapis
+
+commit 75a0b30a3677f7720f474855fc3a1d5ac2a8fd5f
+Author: Jonaszmar <jonasz@so.net.pl>
+Date:   Mon Apr 20 21:04:17 2026 +0200
+
+    Stan repo
+
+commit ebad8b1c2317ec159f326243d36109d8483c6d18
+Author: Jonaszmar <jonasz@so.net.pl>
+Date:   Mon Apr 20 21:03:41 2026 +0200
+
+    Przywrócenie stash i zmiany
+
+commit defaccd02dd373ce28c482dd62da1254916422be
+Merge: e5f1ca0 7caff3e
+Author: Jonaszmar <jonasz@so.net.pl>
+Date:   Mon Apr 20 21:02:32 2026 +0200
+
+    Merge branch 'test'
+
+commit 7caff3ea622ac2e0b1c04de218a9c18f1540162f
+Author: Jonaszmar <jonasz@so.net.pl>
+Date:   Mon Apr 20 21:02:02 2026 +0200
+
+    Diff ostatnich commitów
+
+commit 8872dd1a695384aaab3f3ff42c68da108702f4c3
+Author: Jonaszmar <jonasz@so.net.pl>
+Date:   Mon Apr 20 21:01:24 2026 +0200
+
+    Log na gałęzi test
+
+commit e5f1ca0acca7a70d9e47a05fb7b33e9142735bf1
+Author: Jonaszmar <jonasz@so.net.pl>
+Date:   Mon Apr 20 21:00:42 2026 +0200
+
+    Zapis listy stash
+
+commit 40c6963d42dd38a4707487042da196ce2a3767a4
+Author: Jonaszmar <jonasz@so.net.pl>
+Date:   Mon Apr 20 19:50:04 2026 +0200
+
+    Dodanie historii gałęzi i konfliktu
+
+commit 5bc8b9772d8e9c16d189c832a132c07fefccb1cd
+Merge: 9f51e2c 719055e
+Author: Jonaszmar <jonasz@so.net.pl>
+Date:   Mon Apr 20 19:48:31 2026 +0200
+
+    Merge branch 'test'
+
+commit 9f51e2c47a8d6bbfb6c8238c52ab87d98832abcb
+Author: Jonaszmar <jonasz@so.net.pl>
+Date:   Mon Apr 20 19:40:24 2026 +0200
+
+    Zmiana README na main-poprawka
+
+commit 719055e33c8adae4f8a799dcb2ec75b3196d1942
+Author: Jonaszmar <jonasz@so.net.pl>
+Date:   Mon Apr 20 19:16:01 2026 +0200
+
+    Zmiana README na test
+
+commit 4c79189b2db2b63fbf7e9df82834502a131342a3
+Author: Jonaszmar <jonasz@so.net.pl>
+Date:   Mon Apr 20 19:15:11 2026 +0200
+
+    Zmiana README na main
+
+commit 88b192fe08344948bb28e0ea7a26d59ec91483ba
+Author: Jonaszmar <jonasz@so.net.pl>
+Date:   Mon Apr 20 19:13:10 2026 +0200
+
+    Pliki z wynikami na gałęzi test
+
+commit 4d31626222568e2821c502c538ed9bd1c744ce2e
+Author: Jonaszmar <jonasz@so.net.pl>
+Date:   Mon Apr 20 19:06:03 2026 +0200
+
+    Dodanie logów i szczegółów commita
+
+commit 39079db19f94e3588f49c25cdb60d40c8621ea7a
+Author: Jonaszmar <jonasz@so.net.pl>
+Date:   Mon Apr 20 18:58:42 2026 +0200
+
+    dodano opis zmian z git diff
+
+commit dac85b69096a3210aad5c0132a1fa17769baa5e4
+Author: Jonaszmar <jonasz@so.net.pl>
+Date:   Mon Apr 20 18:45:57 2026 +0200
+
+    Aktualizacja statusów i przywrócenie pliku
+
+commit b9aa5a93046f62f0ac36ba43ad2128c8fb947be2
+Author: Jonaszmar <jonasz@so.net.pl>
+Date:   Mon Apr 20 18:43:27 2026 +0200
+
+    Dodanie plików status
+
+commit 9da60dd735e227c3663552de676922b07919f148
+Author: Jonaszmar <jonasz@so.net.pl>
+Date:   Mon Apr 20 18:41:35 2026 +0200
+
+    dodanie plików wersji git i pomysl

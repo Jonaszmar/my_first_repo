@@ -1,0 +1,2 @@
+origin	git@github.com:Jonaszmar/my_first_repo.git (fetch)
+origin	git@github.com:Jonaszmar/my_first_repo.git (push)
